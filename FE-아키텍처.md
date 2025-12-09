@@ -12,57 +12,65 @@
 
 ---
 
-### 2) 예시 폴더 구조
+### 2) 폴더 구조
 
 ```txt
 src/
- ├─ app/
- │   ├─ (public)/                 # 비로그인 영역
- │   │    ├─ layout.tsx
- │   │    └─ page.tsx
- │   ├─ (auth)/
- │   │    └─ login/
- │   │         └─ page.tsx
- │   ├─ (dashboard)/
- │   │    ├─ layout.tsx
- │   │    └─ users/
- │   │         └─ page.tsx
- │   └─ layout.tsx                # Root layout
+ ├─ app/                            # [라우팅 영역]
+ │   ├─ (auth)/                     # 로그인/회원가입 관련 그룹
+ │   │   ├─ login/
+ │   │   │   └─ page.tsx
+ │   │   └─ signup/
+ │   │   │   └─ page.tsx
+ │   ├─ community/                  # 게시판 라우트
+ │   │   └─ [id]/
+ │   │       └─ page.tsx
+ │   ├─ post/                       # 글쓰기 라우트
+ │   │   └─ page.tsx
+ │   ├─ mypage/                     # 마이페이지 라우트
+ │   │   └─ page.tsx
+ │   ├─ layout.tsx                  # Root Layout
+ │   └─ page.tsx                    # 메인 페이지
  │
- ├─ features/
- │   ├─ users/
- │   │    ├─ api/
- │   │    │    └─ client.ts       # Spring API 호출
- │   │    ├─ queries.ts           # React Query 훅
- │   │    ├─ store.ts             # Zustand (필요하면)
- │   │    ├─ components/
- │   │    │    ├─ UserList.tsx
- │   │    │    └─ UserForm.tsx
- │   │    ├─ types.ts
- │   │    └─ index.ts             # barrel export(선택)
- │   ├─ posts/
- │   │    └─ ...
- │   └─ ...
+ ├─ features/                       # [핵심] 기능별 로직 및 컴포넌트 모음
+ │   ├─ auth/                       # 인증 관련 (로그인/회원가입)
+ │   │   ├─ components/
+ │   │   │   ├─ LoginForm.tsx       
+ │   │   │   └─ SignupForm.tsx      
+ │   │   └─ types.ts
+ │   │
+ │   ├─ users/                      # 사용자 관련
+ │   │   ├─ components/
+ │   │   │   └─ ProfileCard.tsx     
+ │   │   └─ types.ts
+ │   │
+ │   ├─ posts/                      # 게시글 관련
+ │   │   ├─ components/
+ │   │   │   ├─ RecentPostList.tsx  
+ │   │   │   ├─ PostForm.tsx        
+ │   │   │   └─ PostCard.tsx        
+ │   │   └─ types.ts
+ │   │
+ │   └─ community/                  # 커뮤니티/채팅 관련
+ │       ├─ components/
+ │       │   ├─ PopularChatList.tsx 
+ │       │   └─ ChatRoomCard.tsx    
+ │       └─ types.ts
  │
- ├─ components/
- │   ├─ ui/                       # 버튼, 모달 등 공통 UI
- │   └─ layout/                   # 헤더, 풋터 등
+ ├─ components/                     # [공통] 재사용 가능한 UI 모음
+ │   ├─ ui/                         
+ │   │   ├─ button.tsx
+ │   │   ├─ card.tsx
+ │   │   └─ ...
+ │   └─ layout/                     
+ │       └─ Navigation.tsx          
  │
- ├─ lib/
- │   ├─ http.ts                   # HTTP 래퍼 (Next → Spring)
- │   ├─ env.client.ts
- │   ├─ env.server.ts
- │   └─ utils.ts
+ ├─ lib/                            # [유틸] 설정 및 도구
+ │   ├─ utils.ts                    
+ │   └─ constants.ts                
  │
- ├─ providers/
- │   └─ AppProviders.tsx          # React Query, Theme 등
- │
- ├─ styles/
- │   ├─ globals.css
- │   └─ ...
- └─ types/
+ └─ types/                          # [전역 타입]
      └─ global.ts
-```
 
 ---
 
