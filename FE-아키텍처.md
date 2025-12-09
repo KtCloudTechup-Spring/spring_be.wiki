@@ -54,7 +54,8 @@ src/
  │   └─ community/                  # 커뮤니티/채팅 관련
  │       ├─ components/
  │       │   ├─ PopularChatList.tsx 
- │       │   └─ ChatRoomCard.tsx    
+ │       │   └─ ChatRoomCard.tsx
+ │       │   └─ CommunityBoard.tsx    
  │       └─ types.ts
  │
  ├─ components/                     # [공통] 재사용 가능한 UI 모음
