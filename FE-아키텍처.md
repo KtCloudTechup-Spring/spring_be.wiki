@@ -72,6 +72,7 @@ src/
  │
  └─ types/                          # [전역 타입]
      └─ global.ts
+```
 
 ---
 
