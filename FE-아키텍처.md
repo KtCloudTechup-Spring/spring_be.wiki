@@ -77,17 +77,17 @@ src/
 
 ### 3) 프론트 컨벤션 요령
 
-* **파일 네이밍**
+* 파일 네이밍
 
   * 컴포넌트: `PascalCase` (`UserList.tsx`)
   * 훅: `useXxx.ts` (`useUsersQuery.ts`)
   * Zustand store: `store.ts` or `userStore.ts`
-* **“use client” 위치**
+* “use client” 위치
 
   * 최대한 **아래쪽 컴포넌트**에만 붙이기
   * `page.tsx`는 웬만하면 서버 컴포넌트로 두고,
     클라이언트 상호작용은 `features/.../components/xxx`에서 처리
-* **도메인 이름 통일**
+* 도메인 이름 통일
 
   * 프론트 `features/users` ↔ 백엔드 `domain.user`
     → 요구사항/기능정의서의 **기능 ID랑 이름 맞추기**
