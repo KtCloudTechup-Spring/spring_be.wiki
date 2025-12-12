@@ -1,5 +1,6 @@
 
-<img width="801" height="625" alt="스크린샷 2025-12-09 오후 9 21 15" src="https://github.com/user-attachments/assets/8efc70f4-0991-4117-95db-6fb98c5981b2" />
+<img width="801" height="625" alt="스크린샷 2025-12-12 오후 12 47 11" src="https://github.com/user-attachments/assets/b9262fcc-5a03-4e71-866b-1af19dda299a" />
+
 
 ```mermaid
 flowchart LR
