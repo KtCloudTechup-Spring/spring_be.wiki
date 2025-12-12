@@ -68,7 +68,17 @@ src/
  │
  ├─ lib/                            # [유틸] 설정 및 도구
  │   ├─ utils.ts                    
+ │   ├─ http.ts                   # HTTP 래퍼 (Next → Spring)
+ │   ├─ env.client.ts
+ │   ├─ env.server.ts
  │   └─ constants.ts                
+ │
+ ├─ providers/
+ │   └─ AppProviders.tsx          # React Query, Theme 등
+ │
+ ├─ styles/
+ │   ├─ globals.css
+ │   └─ ...
  │
  └─ types/                          # [전역 타입]
      └─ global.ts
@@ -94,5 +104,4 @@ src/
     → 요구사항/기능정의서의 **기능 ID랑 이름 맞추기**
 
 ---
-
 
