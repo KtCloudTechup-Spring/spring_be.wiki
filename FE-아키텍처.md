@@ -39,10 +39,16 @@ src/
  │   │   │   └─ SignupForm.tsx      
  │   │   └─ types.ts
  │   │
- │   ├─ users/                      # 사용자 관련
- │   │   ├─ components/
- │   │   │   └─ ProfileCard.tsx     
- │   │   └─ types.ts
+ │   ├─ users/
+ │   │    ├─ api/
+ │   │    │    └─ client.ts       # Spring API 호출
+ │   │    ├─ queries.ts           # React Query 훅
+ │   │    ├─ store.ts             # Zustand (필요하면, 우선은 학습 목적으로 수동으로 데이터를 rerendering 하지만 어느정도 쉬워지면 zustand 상태관리를 시도해본다.)
+ │   │    ├─ components/
+ │   │    │    ├─ UserList.tsx
+ │   │    │    └─ UserForm.tsx
+ │   │    ├─ types.ts
+ │   │    └─ index.ts             # barrel export(선택)
  │   │
  │   ├─ posts/                      # 게시글 관련
  │   │   ├─ components/
@@ -77,7 +83,7 @@ src/
  │   └─ AppProviders.tsx          # React Query, Theme 등
  │
  ├─ styles/
- │   ├─ globals.css
+ │   ├─ globals.css # 다크모드/라이트모드는 => 추가 구현 형태
  │   └─ ...
  │
  └─ types/                          # [전역 타입]
