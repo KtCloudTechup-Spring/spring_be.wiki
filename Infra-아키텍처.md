@@ -10,3 +10,6 @@ flowchart LR
     Backend --> Cache[(Redis)]
     Front --> CDN[CloudFront]
 ```
+최종 수정
+
+<img width="787" height="625" alt="최종인프라" src="https://github.com/user-attachments/assets/b40506ab-e644-41dd-81a5-23f587563754" />
